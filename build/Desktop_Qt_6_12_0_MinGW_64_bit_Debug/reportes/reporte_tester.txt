@@ -1,0 +1,21 @@
+
+==============================================
+     REPORTE DE USO - CRIPTO MANAGER
+==============================================
+Generado: 2026-12-12 03:07:15
+Alcance: Usuario tester
+
+Total de operaciones: 2
+Exitosas: 2 | Con error: 0
+Tasa de exito: 100.0%
+Ultima operacion: 2026-12-12 02:43:14
+
+Operaciones por algoritmo:
+  Cesar     1
+  XOR       0
+  Vigenere  1
+
+Operaciones por modo:
+  Texto     2
+  Archivo   0
+  Binario   0

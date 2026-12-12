@@ -1,0 +1,7 @@
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/CriptoManager.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/edit_cache.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/rebuild_cache.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/list_install_components.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/install.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/install/local.dir
+C:/Users/gabri/Documents/Programacion3/CriptoManager/build/Desktop_Qt_6_12_0_MinGW_64_bit_Release/CMakeFiles/install/strip.dir

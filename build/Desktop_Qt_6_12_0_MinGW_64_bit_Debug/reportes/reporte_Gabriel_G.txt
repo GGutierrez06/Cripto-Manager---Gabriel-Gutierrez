@@ -1,0 +1,21 @@
+
+==============================================
+     REPORTE DE USO - CRIPTO MANAGER
+==============================================
+Generado: 2026-12-11 14:02:23
+Alcance: Usuario Gabriel_G
+
+Total de operaciones: 9
+Exitosas: 9 | Con error: 0
+Tasa de exito: 100.0%
+Ultima operacion: 2026-12-11 11:29:40
+
+Operaciones por algoritmo:
+  Cesar     5
+  XOR       2
+  Vigenere  2
+
+Operaciones por modo:
+  Texto     6
+  Archivo   1
+  Binario   2
